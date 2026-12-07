@@ -14,7 +14,7 @@
 
 ## English
 
-**YZ Code** is a lightweight, high-performance desktop workbench for coding agents. Connect your own subscriptions across **Claude Code, Codex, Cursor, Antigravity, OpenCode, Grok, Kiro, and Pi** in one unified interface.
+**YZ Code** is a lightweight, high-performance desktop workbench for coding agents. Connect your own subscriptions across **Claude Code, Codex, Cursor, Antigravity, WorkBuddy, DeepSeek Harness, OpenCode, Kiro, and Pi** in one unified interface.
 
 ### Highlights
 - **Zero Telemetry & Local-First Privacy**: All third-party analytics and telemetry endpoints are permanently disabled. Conversations and code stay on your own machine.
@@ -22,7 +22,7 @@
 - **Multi-Agent & Worktree Isolation**: Run parallel sessions across Git worktrees, inspect diffs, test web apps in the built-in preview browser, and drive iOS/Android simulators.
 - **Plugin Center & Cross-Engine Skill Sync**: Built-in starter engineering plugins, one-click Skill sync across Codex / OpenCode / Claude Code / Cursor / Antigravity, plus exportable team presets.
 - **Real-Time Team Webhooks**: Native Feishu (Lark), DingTalk, and WeCom notifications when turns finish, need approval, or fail.
-- **Compliant Antigravity Quota Sync**: Uses Antigravity CLI's official `statusLine` hook (`stack_with_default: true`) to display remaining quota in **Usage → Limits** without touching OAuth tokens or private APIs.
+- **Compliant Antigravity Quota Sync**: Reads remaining quota via Antigravity CLI's official `agy usage --json` command and displays it in **Usage → Limits** without touching OAuth tokens or private APIs.
 - **Automatic In-App Update Reminders**: Checks for updates every 30 minutes and prompts with one-click download and restart-to-install.
 
 ### Download
@@ -62,7 +62,7 @@ Please report bugs or request features in **[GitHub Issues](https://github.com/l
 
 ## 简体中文
 
-**YZ Code** 是一款轻量、高性能的多智能体 AI 编程桌面工作台，统一接入 **Claude Code、Codex、Cursor、Antigravity、OpenCode、Grok、Kiro、Pi** 等本地编程智能体（自带账号 / 订阅即可使用）。
+**YZ Code** 是一款轻量、高性能的多智能体 AI 编程桌面工作台，统一接入 **Claude Code、Codex、Cursor、Antigravity、WorkBuddy、DeepSeek Harness、OpenCode、Kiro、Pi** 等本地编程智能体（自带账号 / 订阅即可使用）。
 
 ### 核心特性
 - **永久零遥测与本地隐私优先**：彻底禁用所有第三方埋点与遥测上报，代码与对话数据完全留在你自己的设备上。
@@ -70,7 +70,7 @@ Please report bugs or request features in **[GitHub Issues](https://github.com/l
 - **多智能体与多工作区并行**：支持 Git Worktree 隔离、多会话并行、内置预览浏览器测试与移动设备模拟器联调。
 - **插件中心与跨引擎 Skill 同步**：内置常用研发规范插件，一键同步 Skills 到 Codex / OpenCode / Claude Code / Cursor / Antigravity，支持团队预设导入导出。
 - **群机器人实时通知**：内置飞书、钉钉、企业微信 Webhook 通知，任务完成、等待审批或异常时即时提醒。
-- **Antigravity 合规配额同步**：基于 Antigravity CLI 官方 `statusLine` 回调机制（保留原生状态栏），在「用量 → 限制」中安全查看剩余配额，不触碰 OAuth Token、不请求任何私有接口。
+- **Antigravity 合规配额同步**：通过 Antigravity CLI 官方 `agy usage --json` 命令读取并在「用量 → 限制」中展示剩余配额，不触碰 OAuth Token、不请求任何私有接口。
 - **应用内自动更新提醒**：客户端每 30 分钟静默检查更新，发现新版本自动弹窗提示一键下载与重启安装。
 
 ### 立即下载
