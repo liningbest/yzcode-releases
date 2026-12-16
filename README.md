@@ -8,6 +8,32 @@
   <a href="#english">English</a> · <a href="#简体中文">简体中文</a> · <a href="https://github.com/liningbest/yzcode-releases/releases/latest">Latest Release / 下载最新版</a> · <a href="https://github.com/liningbest/yzcode-releases/issues">Issues / 问题反馈</a>
 </p>
 
+<p align="center">
+  <img src="./assets/screenshots/workbench.png" alt="YZ Code Workbench & Bottom Thread Status Bar" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/screenshots/providers.png" alt="Multi-Agent Providers & DeepSeek Harness / WorkBuddy" width="100%" />
+      <br />
+      <sub><strong>Multi-Agent Providers · 多智能体提供方</strong><br />DeepSeek Harness (dsh), WorkBuddy, Codex, Claude & more</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/screenshots/plugins.png" alt="YZ Plugins Center & Cross-Engine Skills Sync" width="100%" />
+      <br />
+      <sub><strong>Plugin Center · 插件中心与跨引擎 Skill 同步</strong><br />One-click sync across Codex, OpenCode, Claude Code, Cursor & Antigravity</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="./assets/screenshots/webhooks.png" alt="Team Real-Time Webhooks (Feishu, DingTalk, WeCom)" width="78%" />
+      <br />
+      <sub><strong>Team Webhooks · 团队实时通知</strong> — Feishu (飞书) · DingTalk (钉钉) · WeCom (企业微信)</sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
 <a id="english"></a>
