@@ -20,6 +20,8 @@
 - **Zero Telemetry & Local-First Privacy**: All third-party analytics and telemetry endpoints are permanently disabled. Conversations and code stay on your own machine.
 - **Bilingual UI (Chinese & English)**: Clean Chinese and English interface out of the box for macOS (Apple Silicon) and Windows (x64).
 - **Multi-Agent & Worktree Isolation**: Run parallel sessions across Git worktrees, inspect diffs, test web apps in the built-in preview browser, and drive iOS/Android simulators.
+- **Bottom Thread Status Bar**: Live activity (turns, tool calls, elapsed time), token usage with cache hit rate, and a context usage ring with one-click compaction right beneath the composer (toggleable in Appearance settings).
+- **DeepSeek Harness (`dsh`) & WorkBuddy Integration**: One-click `dsh` detection, install/update (with China mirror support), third-party model routing, and sidebar update reminders, plus native WorkBuddy integration via the official CodeBuddy CLI.
 - **Plugin Center & Cross-Engine Skill Sync**: Built-in starter engineering plugins, one-click Skill sync across Codex / OpenCode / Claude Code / Cursor / Antigravity, plus exportable team presets.
 - **Real-Time Team Webhooks**: Native Feishu (Lark), DingTalk, and WeCom notifications when turns finish, need approval, or fail.
 - **Compliant Antigravity Quota Sync**: Reads remaining quota via Antigravity CLI's official `agy usage --json` command and displays it in **Usage → Limits** without touching OAuth tokens or private APIs.
@@ -31,7 +33,7 @@ Visit **[Latest Release](https://github.com/liningbest/yzcode-releases/releases/
 
 | Platform | Asset | Notes |
 | --- | --- | --- |
-| **macOS (Apple Silicon / M1–M4)** | `YZ-Code-<version>-arm64.dmg` | Drag `YZ Code.app` into `/Applications` |
+| **macOS (Apple Silicon)** | `YZ-Code-<version>-arm64.dmg` | Drag `YZ Code.app` into `/Applications` |
 | **Windows (x64)** | `YZ-Code-<version>-x64.exe` | Run installer; supports automatic in-app updates |
 
 > Once installed, future releases are delivered automatically via in-app update reminders.
@@ -68,6 +70,8 @@ Please report bugs or request features in **[GitHub Issues](https://github.com/l
 - **永久零遥测与本地隐私优先**：彻底禁用所有第三方埋点与遥测上报，代码与对话数据完全留在你自己的设备上。
 - **开箱即用中英文界面**：支持简体中文与英文自由切换，适配 macOS（Apple Silicon）与 Windows（x64）。
 - **多智能体与多工作区并行**：支持 Git Worktree 隔离、多会话并行、内置预览浏览器测试与移动设备模拟器联调。
+- **底部线程状态栏**：聊天输入框下方实时展示轮次、工具调用与耗时、Token 总量与缓存命中率，以及上下文占用环与一键压缩（可在「外观」设置中随时开关）。
+- **DeepSeek Harness（`dsh`）与 WorkBuddy 开箱集成**：设置页支持一键检测、安装与更新 `dsh`（支持国内镜像源）及第三方模型路由配置，侧边栏自动提示 `dsh` 版本更新；WorkBuddy 通过官方 CodeBuddy CLI 原生接入。
 - **插件中心与跨引擎 Skill 同步**：内置常用研发规范插件，一键同步 Skills 到 Codex / OpenCode / Claude Code / Cursor / Antigravity，支持团队预设导入导出。
 - **群机器人实时通知**：内置飞书、钉钉、企业微信 Webhook 通知，任务完成、等待审批或异常时即时提醒。
 - **Antigravity 合规配额同步**：通过 Antigravity CLI 官方 `agy usage --json` 命令读取并在「用量 → 限制」中展示剩余配额，不触碰 OAuth Token、不请求任何私有接口。
@@ -79,7 +83,7 @@ Please report bugs or request features in **[GitHub Issues](https://github.com/l
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
-| **macOS (Apple Silicon / M1–M4)** | `YZ-Code-<version>-arm64.dmg` | 下载后拖入「应用程序」文件夹 |
+| **macOS (Apple Silicon)** | `YZ-Code-<version>-arm64.dmg` | 下载后拖入「应用程序」文件夹 |
 | **Windows (x64)** | `YZ-Code-<version>-x64.exe` | 双击安装，支持应用内自动增量更新 |
 
 > 安装完成后，客户端会自动检测并提示后续版本更新，无需每次手动来仓库下载。
