@@ -4,7 +4,7 @@
   <img src="./assets/yz-code.png" width="52" alt="" valign="middle" /> YZ Code
 </h1>
 
-<p align="center"><strong>A coding workspace for multiple AI agents on macOS and Windows</strong></p>
+<p align="center"><strong>Multi-agent AI coding for macOS and Windows</strong></p>
 
 <p align="center">
   <a href="./README.zh-CN.md">简体中文</a> ·
@@ -13,7 +13,9 @@
   <a href="https://github.com/liningbest/yzcode-releases/issues">Issues</a>
 </p>
 
-Ask Codex to fix a bug, have Claude Code review the patch, and run the tests yourself in the same window. YZ Code brings your agents, Git changes, terminal, and browser preview together around the project you're working on.
+**YZ Code** brings Codex, Claude Code, DeepSeek Harness, WorkBuddy, and OpenCode into one desktop app. It also connects to other coding agents through the Agent Client Protocol (ACP).
+
+Ask Codex to fix a bug, then type `@` and select a Claude model to review the patch. Follow the review beside your main conversation, inspect the Git diff, and run the tests in the built-in terminal.
 
 ![YZ Code showing project threads, a TypeScript fix, regression cases, and the Git panel](./assets/screenshots/workbench.png)
 

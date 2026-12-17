@@ -2,7 +2,7 @@
   <img src="./assets/yz-code.png" width="52" alt="" valign="middle" /> YZ Code
 </h1>
 
-<p align="center"><strong>多智能体 AI 编程桌面工作台 · macOS 与 Windows</strong></p>
+<p align="center"><strong>多智能体 AI 编程工作台 · macOS / Windows</strong></p>
 
 <p align="center">
   <a href="./README.md">English</a> ·
@@ -11,7 +11,9 @@
   <a href="https://github.com/liningbest/yzcode-releases/issues">反馈</a>
 </p>
 
-让 Codex 修复一个问题，指定 Claude Code 复查改动，再亲自在终端跑一遍测试。YZ Code 把多个编程智能体、Git 差异、终端和浏览器预览放在同一个窗口里，方便你随时查看进度、给出反馈、验收结果。
+**YZ Code** 让你在同一个桌面应用里使用 Codex、Claude Code、DeepSeek Harness、WorkBuddy 和 OpenCode，也可以通过 ACP 协议接入其他编程智能体。
+
+比如，让 Codex 修复一个问题，再输入 `@` 选中 Claude 模型，指定它复查改动。你可以在主会话旁边跟进审查，查看 Git 差异，再用内置终端跑一遍测试。
 
 ![YZ Code 中文工作台，左侧是项目会话，中间是周报日期修复和回归用例，右侧是 Git 面板](./assets/screenshots/workbench-zh-CN.png)
 
